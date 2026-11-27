@@ -1,0 +1,1 @@
+# make4yu-sample-salon
